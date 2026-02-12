@@ -49,7 +49,7 @@ Todas las funcionalidades planeadas están implementadas: menú interactivo, con
 ![Ejecución de Conversión](./images/Working.png)
 
 ### Salida del programa
-![Salida del Programa](./images/leaving.png)
+![Salida del Programa](./images/Leaving.png)
 
 ---
 
@@ -84,4 +84,5 @@ git clone https://github.com/MarioMurillo2022/Alura_Challenge_Currency_Converter
 ## 📄 Licencia
 Este proyecto está bajo la licencia **MIT**.  
 Consulta el archivo [LICENSE](./LICENSE) para más detalles.
+
 
